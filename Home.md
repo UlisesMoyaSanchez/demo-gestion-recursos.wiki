@@ -18,8 +18,11 @@ In addition  we need to  *install* the `gcloud sdk` or `gcloud cli`. Please  fol
 To install on Linux or Windows, you can use pip, Conda, Mamba or Choco
 
 ```bash
-# to install with pip:
-pip install dvc
+# to install with pip on Linux:
+$ pip install dvc
+
+# to install with pip on Windows:
+py -m pip install dvc
 
 # to install with Conda and Mamba:
 conda install -c conda-forge mamba
