@@ -37,7 +37,7 @@ Depending on the type of the remote storage you plan to use, you might need to i
 ```bash
 $ pip install dvc-gdrive
 ```
-to install dvc for `gcp bucket` (this is the most important)
+to install dvc for `gcp bucket` (**this is the most important**)
 ```bash
 $ pip install dvc-gs
 ```
