@@ -35,11 +35,19 @@ choco install dvc
 Depending on the type of the remote storage you plan to use, you might need to install optional dependencies: dvc-s3, dvc-azure, dvc-gdrive, dvc-gs, dvc-oss, dvc-ssh
 
 ```bash
+# to install on Linux:
 $ pip install dvc-gdrive
+
+# to install on Windows:
+py -m pip install dvc-gdrive
 ```
 to install dvc for `gcp bucket` (**this is the most important**)
 ```bash
+# to install on Linux:
 $ pip install dvc-gs
+
+# to install on Windows:
+py -m pip install dvc-gs
 ```
 to see the health of your dvc you could run `dvc-doctor`
 
@@ -199,8 +207,7 @@ $ dvc push
 ## dvc pull
 After running dvc push above, the dvc pull command afterwards was short-circuited by DVC for efficiency.
 ```bash
-$ rm -rf .dvc/cache
-$ rm -rf data/
+$ rm -r data/
 ```
 Now we can run dvc pull to retrieve the data from the remote:
 
