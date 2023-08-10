@@ -15,11 +15,18 @@ libgif-dev libjpeg-dev libpango1.0-dev librsvg2-dev
 ```
 In addition  we need to  *install* the `gcloud sdk` or `gcloud cli`. Please  follow the instructions on next link: https://cloud.google.com/sdk/install
 
-To install Linux,pip, Conda or Mamba
+To install on Linux or Windows, you can use pip, Conda, Mamba or Choco
 
 ```bash
+# to install with pip:
 pip install dvc
+
+# to install with Conda and Mamba:
+conda install -c conda-forge mamba
 mamba install -c conda-forge dvc
+
+# to install with choco:
+choco install dvc
 ```
 
 Depending on the type of the remote storage you plan to use, you might need to install optional dependencies: dvc-s3, dvc-azure, dvc-gdrive, dvc-gs, dvc-oss, dvc-ssh
