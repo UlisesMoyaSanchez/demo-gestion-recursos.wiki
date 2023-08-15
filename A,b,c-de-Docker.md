@@ -3,7 +3,7 @@ El término "Docker" se aplica a diferentes conceptos, entre los que se incluyen
 Con Docker, puede utilizar los contenedores como máquinas virtuales muy livianas y modulares, y obtiene la flexibilidad necesaria para crearlos, implementarlos, copiarlos y trasladarlos de un entorno a otro, lo cual le permite optimizar las aplicaciones para la nube. [Link para más información](https://www.redhat.com/es/topics/containers/what-is-docker).
 
 
-![image](uploads/b924bcdd7584e45c741489ed3edb4dcd/image.png)
+![Image Linux Containers LXC](https://camo.githubusercontent.com/3abbd2b61fcb74805b2b48e41e2fead897322c39dab533de0231e13ac18e968b/68747470733a2f2f6c696e7578636f6e7461696e6572732e6f72672f7374617469632f696d672f636f6e7461696e6572732e706e67)
 [Linux Containers LXC](https://linuxcontainers.org/)
 
 
