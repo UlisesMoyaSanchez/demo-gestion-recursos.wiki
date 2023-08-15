@@ -1,6 +1,6 @@
 El término "Docker" se aplica a diferentes conceptos, entre los que se incluyen un proyecto de la comunidad open source y sus herramientas; Docker Inc., la principal empresa promotora del proyecto; y las herramientas que la empresa respalda formalmente. 
 
-Con Docker, puede utilizar los contenedores como máquinas virtuales muy livianas y modulares, y obtiene la flexibilidad necesaria para crearlos, implementarlos, copiarlos y trasladarlos de un entorno a otro, lo cual le permite optimizar las aplicaciones para la nube.[linkdereferencia](https://www.redhat.com/es/topics/containers/what-is-docker)
+Con Docker, puede utilizar los contenedores como máquinas virtuales muy livianas y modulares, y obtiene la flexibilidad necesaria para crearlos, implementarlos, copiarlos y trasladarlos de un entorno a otro, lo cual le permite optimizar las aplicaciones para la nube. [Link](https://www.redhat.com/es/topics/containers/what-is-docker) para más información.
 
 
 ![image](uploads/b924bcdd7584e45c741489ed3edb4dcd/image.png)
