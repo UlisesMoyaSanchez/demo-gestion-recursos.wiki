@@ -15,7 +15,7 @@ Docker, por sí solo, puede gestionar contenedores individuales. Si comienza a u
 Docker permite crear aplicaciones, servicios y entornos de desarrollo, empaquetando todo el software necesario para estos fines, de forma confiable y automatizada, en ambientes auto-contenidos llamados contenedores.
 - [Instrucciones para instalar `docker`](https://docs.docker.com/install/)
 
-- [Instrucciones para usar `docker` sin `sudo`](https://docs.docker.com/engine/install/linux-postinstall/)
+- [Instrucciones para usar `docker` con `sudo`](https://docs.docker.com/engine/install/linux-postinstall/)
 
 ## `Dockerfile`
 Para crear un contenedor de docker, escribimos las instrucciones que especifican el entorno en un `Dockerfile`, por ejemplo, para crear un contenedor que ejecuta un script de python podemos usar el siguiente `Dockerfile`:
