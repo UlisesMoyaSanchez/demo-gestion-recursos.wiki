@@ -25,6 +25,9 @@ label-studio start
 ```
 It should open up a web browser with the url: localhost:8080 or 8081, now you can use _Label Studio_
 
+## Limitations
+`Maximum total size of all files is 262144000 bytes) `
+
 ## Video labeling
 In _Label Studio_ you can label every format to help you in the training of a model, or simply use it for a guide, for this example we are gonna label a video of an aquarium:
 
