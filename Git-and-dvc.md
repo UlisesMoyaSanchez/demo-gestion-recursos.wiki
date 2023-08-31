@@ -90,3 +90,27 @@ gcloud auth list
 ```bash
 dvc remote add <'name that you want for the remote'> <'url to the bucket starting with gs://'>
 ```
+
+13. Use the command `modify` just once to set the version_aware:
+```bash
+dvc remote modify storage version_aware true
+```
+
+14. Push the data to the bucket with `push`:
+```bash
+dvc push -r <'name of the remote'>
+```
+
+15. See the changes with `status`, the command `push` modified the data.dvc so it will will show that file:
+```bash
+git status
+```
+
+16. Upload the changes to git:
+```bash
+git add .dvc/ data.dvc
+git commit -m "first upload of data"
+git tag -a v0 -m "v0"
+```
+
+### Now all of the files are on the bucket and everything is functional, every time you change the data, you need to follow the steps 5-9 and 14-16
