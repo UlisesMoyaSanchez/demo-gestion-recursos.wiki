@@ -1,7 +1,7 @@
 # Steps to initialize with git and dvc
 
 ## First steps
-_**You need to have installed the dependencies to use the cli with [dvc](https://dvc.org/doc/install/windows#:~:text=Install%20with%20pip,-We%20strongly%20recommend), [dvc-gs](https://dvc.org/doc/install/windows#:~:text=gdrive%5D%2C%20%5B-,gs,-%5D%2C%20%5Boss), and [git](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git)**_
+_**You need to have installed the dependencies to use the cli with [dvc](https://dvc.org/doc/install/windows#:~:text=Install%20with%20pip,-We%20strongly%20recommend), [dvc-gs](https://dvc.org/doc/install/windows#:~:text=gdrive%5D%2C%20%5B-,gs,-%5D%2C%20%5Boss), [git](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git) and [gcloud-sdk](https://cloud.google.com/sdk/docs/install-sdk?hl=es-419)**_
 
 1. Once you have created your repository, you have to use the command `clone` to install the repository on local
 ```bash
@@ -73,4 +73,15 @@ git push origin main
 9. See if the repository is up to date:
 ```bash
 git status
+```
+
+10. Now login to your google account to access the bucket in your cloud with the command `auth`
+```bash
+gcloud auth login
+gcloud auth application-default login
+```
+
+11. To see if the account was updated, use the command `auth`:
+```bash
+gcloud auth list
 ```
