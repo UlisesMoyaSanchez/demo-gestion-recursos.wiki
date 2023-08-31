@@ -56,4 +56,21 @@ dvc add data
 6. Use the command `status` to see the changes tracked:
 ```bash
 git status
-``` 
+```
+
+7. Use the command `add`, `commit` and `tag` to upload the changes to the repository:
+```bash
+git add .gitignore data.dvc .dvc/
+git commit -m "first upload of data"
+git tag -a v0 -m "v0"
+```
+
+8. Push the changes to the repository with the command `push`:
+```bash
+git push origin main
+```
+
+9. See if the repository is up to date:
+```bash
+git status
+```
