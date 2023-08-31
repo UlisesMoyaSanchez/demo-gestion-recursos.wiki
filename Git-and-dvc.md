@@ -5,7 +5,7 @@ _**You need to have installed the dependencies to use the cli with [dvc](https:/
 
 1. Once you have created your repository, you have to use the command `clone` to install the repository on local
 ```bash
-git clone 'url of your repository
+git clone 'url of your repository'
 ```
 
 2. Now, to initialize `dvc`, this command will create all the files needed to use dvc in this repository, all folders will apear in '.gitignore' in case you add them to the bucket:
@@ -20,8 +20,8 @@ dvc init
 'Your repository'/
 │───.dvc/
 │───.git/
-│───.dvcignore  //in this file dvc will config all the files that doesn't need to be in the bucket
-│───.gitignore  //in this file dvc will config all the files that doesn't need to be in git like the data
+│───.dvcignore  //in this file dvc will config all the files that doesnt need to be in the bucket
+│───.gitignore  //in this file dvc will config all the files that doesnt need to be in git like the data
 └───code/
     │───app.py
     └───test.py
