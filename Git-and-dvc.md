@@ -88,5 +88,5 @@ gcloud auth list
 
 12. Now use the command `remote` to set the reference to the bucket:
 ```bash
-dvc remote add 'name that you want for the remote' 'url to the bucket starting with gs://'
+dvc remote add <'name that you want for the remote'> <'url to the bucket starting with gs://'>
 ```
