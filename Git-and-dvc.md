@@ -75,7 +75,7 @@ git push origin main
 git status
 ```
 
-10. Now login to your google account to access the bucket in your cloud with the command `auth`
+10. Now login to your google account to access the bucket in your cloud with the command `auth`:
 ```bash
 gcloud auth login
 gcloud auth application-default login
@@ -84,4 +84,9 @@ gcloud auth application-default login
 11. To see if the account was updated, use the command `auth`:
 ```bash
 gcloud auth list
+```
+
+12. Now use the command `remote` to set the reference to the bucket:
+```bash
+dvc remote add <name that you want for the remote> <url to the bucket starting with gs://>
 ```
