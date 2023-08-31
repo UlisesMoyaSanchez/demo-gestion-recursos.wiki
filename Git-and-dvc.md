@@ -45,7 +45,7 @@ dvc init
 ### **IMPORTANT**
 4. Use the command `status` to see all the changes on the repository, this command will show you all the files that are tracked in the git changes, so use the command everytime you add something:
 ```bash
-git status // for now this command will tell you that you have new files like 'data/', '.dvc/' and '.gitignore'
+git status // this will tell you that you have new files like 'data/', '.dvc/' and '.gitignore'
 ``` 
 
 5. Now you need to add the folders of data to dvc with the command add, it will automatically add 'data/' to the file '.gitignore' and will create a file named 'data.dvc', this file will have the control of all the control of the data when you `pull` or `push` to the bucket:
@@ -53,4 +53,7 @@ git status // for now this command will tell you that you have new files like 'd
 dvc add data
 ```
 
-6. 
+6. Use the command `status` to see the changes tracked:
+```bash
+git status
+``` 
