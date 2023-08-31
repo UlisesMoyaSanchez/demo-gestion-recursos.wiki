@@ -123,7 +123,7 @@ dvc pull
 * To change versions of the data it will be this way:
 > 1. Pull the data.dvc from the version you want:
 > ```bash
-> git checkout <'name of id of the commit you want to restore'> data.dvc
+> git checkout <'name or id of the commit you want to restore'> data.dvc
 > ```
 > 2. Now pull the data from the bucket:
 > ```bash
