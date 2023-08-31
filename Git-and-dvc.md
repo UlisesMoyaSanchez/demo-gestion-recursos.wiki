@@ -114,3 +114,14 @@ git tag -a v0 -m "v0"
 ```
 
 ### Now all of the files are on the bucket and everything is functional, every time you change the data, you need to follow the steps 5-9 and 14-16
+
+* To pull the data from the bucket use the command pull:
+```bash
+dvc pull
+```
+
+* To change versions of the data it will be this way:
+> 1. Pull the data.dvc from the version you want:
+> ```bash
+> git checkout <'name of id of the commit you want to restore'> data.dvc
+> ```
