@@ -124,5 +124,8 @@ dvc pull
 > 1. Pull the data.dvc from the version you want:
 > ```bash
 > git checkout <'name of id of the commit you want to restore'> data.dvc
+> ```> 
+2. Now pull the data from the bucket:
+> ```bash
 > dvc pull
 > ```
