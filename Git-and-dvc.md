@@ -42,3 +42,8 @@ dvc init
     └───tests/
         └───test1.jpg
 ```
+### **IMPORTANT**
+4. Use the command `status` to see all the changes on the repository, this command will show you all the files that are tracked in the git changes, so use the command everytime you add something:
+```bash
+git status
+``` 
