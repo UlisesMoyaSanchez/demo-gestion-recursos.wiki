@@ -88,7 +88,7 @@ gcloud auth list
 
 12. Now use the command `remote` to set the reference to the bucket:
 ```bash
-dvc remote add <'name that you want for the remote'> <'url to the bucket starting with gs://'>
+dvc remote add -d <'name that you want for the remote'> <'url to the bucket starting with gs://'>
 ```
 
 13. Use the command `modify` just once to set the version_aware:
