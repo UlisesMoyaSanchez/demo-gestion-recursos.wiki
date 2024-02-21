@@ -4,6 +4,11 @@ DVC is a tool for data science that takes advantage of existing software enginee
 
 DVC can be installed on Visual Studio Code, any system terminal, and used as a Python library.
 
+## Warnings 
+
+* Different Python or DVC versions could present conflicts (if you *push* with a certain DVC/python version you have to *pull* with the same version)
+* We recommend adding the DVC doctor output in an md file to track 
+* If you want to track several files, consider using a zip or tar file to make the pull/push faster
 
 
 ## Install
